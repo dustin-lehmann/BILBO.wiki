@@ -20,3 +20,10 @@ We assume that we start with a fresh installation of Windows 10/11 without any i
 ## MacOS
 
 ## Linux
+
+
+
+# Run the Host Program
+1. Navigate to `Software/host/RobotManager`
+2. run `python ./main.py`
+3. (optional): connect bluetooth gamepads before or during running the host program
