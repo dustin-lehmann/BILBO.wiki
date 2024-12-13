@@ -17,6 +17,8 @@ We assume that we start with a fresh installation of Windows 10/11 without any i
 *  Give any name and click "Finish"
 *  Repeat for "Outbound Rules"
 
+**Attention**: If additional Firewalls are installed, please make sure to open up the TCP ports as well, otherwise it could lead to connection issues.
+
 ## MacOS
 
 ## Linux
